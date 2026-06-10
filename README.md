@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img 
-      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=F2C811&center=true&vCenter=true&width=900&lines=Power+BI+%7C+DAX+%7C+SQL+%7C+Snowflake;Enterprise+Dashboards+%7C+KPI+Reporting+%7C+Data+Modeling;Tabular+Editor+%7C+DAX+Studio+%7C+Semantic+Models" 
+      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=F2C811&center=true&vCenter=true&width=900&lines=Power+BI+%7C+SQL+%7C+Snowflake;Enterprise+Dashboards+%7C+KPI+Reporting+%7C+Data+Modeling;Tabular+Editor+%7C+DAX+Studio+%7C+Semantic+Models" 
       alt="Typing SVG" 
     />
   </a>
