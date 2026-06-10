@@ -63,6 +63,10 @@
 <img src="https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 </a>
 
+<a href="https://www.microsoft.com/en-us/microsoft-fabric" target="_blank">
+<img src="https://img.shields.io/badge/Microsoft_Fabric-742774?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+</a>
+
 </p>
 
 ### Languages & Dev Tools
